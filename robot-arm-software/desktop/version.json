@@ -1,1 +1,5 @@
-{"notes":"Launcher renamed to RobotArmAi.bat.","url":"https://github.com/nbcnc3-ui/robot-arm/releases/download/v1.0.2/robot-arm-pc-app.zip","version":"1.0.2"}
+{
+  "notes": "v18 arm: steps per degree updated (shoulder 50:1, elbow 20:1, wrist belt 5.625:1, base and rotate direct drive, 16x microstepping). Set Mach3 Motor Tuning and driver DIP switches to match.",
+  "url": "https://github.com/nbcnc3-ui/robot-arm/releases/download/v1.0.3/robot-arm-pc-app.zip",
+  "version": "1.0.3"
+}
